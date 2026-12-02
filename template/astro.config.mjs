@@ -4,10 +4,9 @@ import tailwind from '@astrojs/tailwind';
 import AdSlot from '@geturnet/islamic-online-app/AdSlot';
 import { names99 } from '@geturnet/islamic-online-app/names99';
 
-// GitHub Pages project site: https://geturnet.github.io/islamic-online-app/
 export default defineConfig({
-  site: 'https://geturnet.github.io',
-  base: '/islamic-online-app',
+  site: 'https://workers.dev',
+  base: '/',
   integrations: [react(), tailwind()],
   output: 'static',
   i18n: {
@@ -18,3 +17,4 @@ export default defineConfig({
     }
   }
 });
+
