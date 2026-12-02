@@ -3,8 +3,8 @@ import react from "@astrojs/react";
 import tailwind from "@astrojs/tailwind";
 
 export default defineConfig({
-  site: "https://geturnet.github.io",
-  base: "/islamic-online-app",
+  site: "https://workers.dev",
+  base: "/",
   srcDir: "./template/src",
   publicDir: "./public",
   output: "static",
